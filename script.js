@@ -35,7 +35,7 @@ document.addEventListener("DOMContentLoaded", function () {
             switch (duration) {
                 case "2": feeCow += 500000; break;   // No Req
                 case "3": feeCow += 700000; break;   // Có Req
-                case "4": feeVND += 15000; feeCow += 15000000; break; // Kéo server
+                case "4": feeVND += 15000; feeCow += 1500000; break; // Kéo server
                 case "5": feeVND += 25000; feeCow += 2500000; break;
                 case "6": feeVND += 35000; feeCow += 3500000; break; // Kéo vote
             }
@@ -58,3 +58,4 @@ document.addEventListener("DOMContentLoaded", function () {
         `;
     });
 });
+
